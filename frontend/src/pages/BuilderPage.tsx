@@ -38,9 +38,9 @@ export function BuilderPage() {
     <div className="draft-app">
       <div className="app-header">
         <div className="app-title">
-          Draft<span>.</span> AI PRESENTATION BUILDER
+          Praksham<span>.</span> AI PRESENTATION BUILDER
         </div>
-        <div className="app-tag">content by Claude · templates fixed</div>
+        <div className="app-tag">Content that you like will be generated</div>
       </div>
 
       <Toolbar
