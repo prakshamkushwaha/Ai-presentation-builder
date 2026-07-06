@@ -1,0 +1,19 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/*.tsbuildinfo
+
+# Backend
+backend/__pycache__/
+backend/venv/
+backend/.env
+backend/*.pyc
+
+# Generated files
+outputs/*
+!outputs/.gitkeep
+uploads/*
+!uploads/.gitkeep
+
+.DS_Store
